@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+/microstop_v10_final*/
+/data/HCCI Dataset .zip
+/data/HCCI Dataset.zip

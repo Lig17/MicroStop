@@ -1,0 +1,36 @@
+MICROSTOP — 2-MINUTE VIDEO SCRIPT
+Challenge 3.19: Know when to stop
+Lighittha PR and Prithivraj Selvakumar
+Target: ~255 spoken words, 120 seconds. Screen-record the matching six-slide presentation.
+Do not narrate the timing or bracketed visual instructions. Pause briefly at the main results.
+
+0:00–0:15 | SLIDE 1 — Opening
+[Show the real SEM image and cyan measurement boundary. Hold title.]
+What if a microscope could recognize when another image is not worth taking? We are Lighittha and Prithivraj, and our solution, MicroStop, estimates eutectic-carbide area while deciding when to stop imaging.
+
+0:15–0:34 | SLIDE 2 — The challenge
+[Show the four registered acquisitions, all of the same microstructure.]
+These images show the same material region, yet their contrast differs across detectors and dwell settings. More images are not necessarily more evidence. We begin with inexpensive low-dwell backscattered electron imaging and separate physical phase evidence from acquisition-induced shadows.
+
+0:34–0:56 | SLIDE 3 — Method and concrete decision
+[Point to the cyan boundary band; then the actual case trace.]
+Our key addition is boundary-restricted verification. When the BSE partition is fragmented, we selectively request a registered low-dwell secondary-electron image. Rather than averaging the whole image, we use SE only near corroborated boundaries. Here, the estimate moves from 45.66 to 41.32 percent, against an expert reference of 41.12 percent.
+
+0:56–1:19 | SLIDE 4 — Headline evidence
+[Point to MicroStop and the all-four-views comparator; pause on 96.79%.]
+Across twelve regions held out by specimen, our extended track reaches 1.697 percentage points mean absolute error, versus 1.665 for all four views. We use only 3.21 percent of the dwell-based cost proxy, saving 96.79 percent. At identical cost, random acquisition has 2.072 points error: MicroStop reduces that by 18 percent.
+
+1:19–1:39 | SLIDE 5 — Reliability, including abstention
+[Highlight all 12 bars below the 5-pp line; show standard track flag.]
+We accepted all twelve extended-track regions with zero observed wrong stops, never requesting high-dwell imaging. In compact-only training, we accepted eleven, flagged one and again observed zero wrong stops. Empirical intervals quantify uncertainty, but do not guarantee future coverage.
+
+1:39–2:00 | SLIDE 6 — Close
+[Show source, method, and final takeaway. End on the slogan.]
+Our evaluation is a controlled replay with only three independent specimens, and the public data informed development. We provide the reproducible notebook, complete decision traces and equal-cost baselines. Our goal is not just better segmentation. It is scientifically responsible measurement: know when evidence is enough, and know when it is not.
+
+RECORDING CHECK
+• Keep video close to 120 seconds; practice once at ~130 words/minute.
+• Make the figures full screen. Use slides rather than showing lengthy code.
+• In a 1080p video, keep the chart axes and numeric labels readable.
+• Do not claim leaderboard rank, physical acquisition time/dose savings, or that error is below 1.6 pp.
+• Credit dataset authors and MIT starter on the closing slide; keep the unlisted/public video accessible without login.
