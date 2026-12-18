@@ -29,9 +29,10 @@ Python 3.13.16 (recorded environment); no GPU required. Create an environment an
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+python data/assemble_compact.py
 jupyter notebook MicroStop.ipynb
 ```
-Run All. The bundled compact archive defaults to **standard**; all output is written to `microstop_v10_final/`. Headless option:
+The compact archive is stored losslessly in 13 chunks in the GitHub repository; the command above reconstructs and verifies it (the full downloadable submission ZIP already includes the assembled archive). Run All. The bundled compact archive defaults to **standard**; all output is written to `microstop_v10_final/`. Headless option:
 ```bash
 jupyter nbconvert --to notebook --execute MicroStop.ipynb --output MicroStop_executed.ipynb --ExecutePreprocessor.timeout=-1
 ```
